@@ -50,7 +50,7 @@ AI_USE_LOG.md              registro del uso de IA para la declaración del infor
 
 ```bash
 pip install -r requirements.txt
-python -m pytest                                   # 13 pruebas, segundos
+python -m pytest                                   # 22 pruebas, segundos
 python scripts/download_data.py                    # ~1 GB
 python -m src.evaluate --split dev --method bm25   # baseline
 ```
