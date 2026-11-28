@@ -74,6 +74,3 @@ python -m src.spanish_template --split test --n 30     # elige 30 consultas con 
 python -m src.evaluate --split test --method dense --queries-es data/es/queries_es.csv --final
 ```
 
-## Estado
-
-Ver `PLAN.md`.
