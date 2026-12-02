@@ -1,13 +1,14 @@
 """Elige N consultas al azar (semilla fija, sin mirar ningún resultado) y arma la
 plantilla CSV para traducirlas al español a mano.
 
-    python -m src.spanish_template --split test --n 30
+    python -m src.spanish_template --split dev --n 30
 
-Completar title_es y text_es, y evaluar con:
-    python -m src.evaluate --split test --method bm25 --queries-es data/es/queries_es.csv --final
+Completar title_es y text_es, y evaluar (en dev, sin --final) con:
+    python -m src.evaluate --split dev --method bm25 --queries-es data/es/queries_es.csv --out results/es
 
+Las traducciones usadas en el trabajo ya están en results/es/queries_es.csv.
 Si se usa una herramienta de traducción o IA para el borrador, hay que declararlo en
-la declaración de uso de IA del informe (ver REGISTRO_USO_IA.md).
+la declaración de uso de IA del informe.
 """
 import argparse
 import csv
@@ -20,7 +21,7 @@ from .data import load_queries
 def main(argv=None):
     p = argparse.ArgumentParser()
     p.add_argument("--data", default="data/trec_tot_2023")
-    p.add_argument("--split", choices=["train", "dev", "test"], default="test")
+    p.add_argument("--split", choices=["train", "dev", "test"], default="dev")
     p.add_argument("--n", type=int, default=30)
     p.add_argument("--seed", type=int, default=0)
     p.add_argument("--out", default="data/es/queries_es.csv")
