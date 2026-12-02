@@ -47,7 +47,7 @@ def main() -> int:
     try:
         download(QRELS_TEST_URL, OUT / "2023-qrels.txt")
     except requests.RequestException as e:
-        print(f"AVISO: no se pudieron bajar los qrels de test ({e}). Ver PLAN.md.")
+        print(f"AVISO: no se pudieron bajar los qrels de test ({e}).")
     print("listo")
     return 0
 

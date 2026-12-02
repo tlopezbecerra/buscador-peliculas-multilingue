@@ -7,7 +7,7 @@ Completar title_es y text_es, y evaluar con:
     python -m src.evaluate --split test --method bm25 --queries-es data/es/queries_es.csv --final
 
 Si se usa una herramienta de traducción o IA para el borrador, hay que declararlo en
-la declaración de uso de IA del informe (ver AI_USE_LOG.md).
+la declaración de uso de IA del informe (ver REGISTRO_USO_IA.md).
 """
 import argparse
 import csv

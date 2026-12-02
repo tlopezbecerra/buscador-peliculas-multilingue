@@ -103,3 +103,15 @@ def test_main_writes_analysis_files(tmp_path):
     assert (tmp_path / "analysis_dev.json").exists()
     assert "| a |" in (tmp_path / "analysis_dev.md").read_text()
     assert "Diferencias pareadas" in to_markdown(res)
+
+
+def test_build_prediction_rows():
+    from src.predictions import build_rows
+    queries = [{"id": "q1"}, {"id": "q2"}]
+    runs = [["a", "b", "c"], ["x", "y", "z"]]
+    qrels = {"q1": {"b"}, "q2": {"gold"}}
+    titles = {"a": "Peli A", "b": "Peli B", "gold": "Peli Oro"}
+    r1, r2 = build_rows(queries, ["t1", "t2"], runs, qrels, titles, n=2)
+    assert (r1["acierto_top10"], r1["posicion_correcta"], r1["propuesta_2"]) == ("sí", 2, "Peli B")
+    assert (r2["acierto_top10"], r2["posicion_correcta"], r2["titulo_correcto"]) == ("no", "fuera del top 1000", "Peli Oro")
+    assert "propuesta_3" not in r1 and r2["propuesta_1"] == "x"

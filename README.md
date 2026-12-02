@@ -37,20 +37,20 @@ src/dense.py               embeddings BGE-M3 (por shards, reanudable)
 src/metrics.py             métricas
 src/evaluate.py            evaluación por método y split
 src/spanish_template.py    plantilla para traducir consultas al español
+src/predictions.py          lista los 10 títulos que propone el sistema por consulta
 notebooks/colab_run.ipynb  celdas para correr todo en Colab
 tests/                     pruebas (datos de juguete, solo para probar el código)
 data/                      datos descargados (ignorado por git)
 results/                   métricas y detalle por consulta
 report/                    informe PDF
-PLAN.md                    cronograma, hallazgos y pendientes
-AI_USE_LOG.md              registro del uso de IA para la declaración del informe
+REGISTRO_USO_IA.md              registro del uso de IA para la declaración del informe
 ```
 
 ## Cómo reproducir
 
 ```bash
 pip install -r requirements.txt
-python -m pytest                                   # 22 pruebas, segundos
+python -m pytest                                   # 23 pruebas, segundos
 python scripts/download_data.py                    # ~1 GB
 python -m src.evaluate --split dev --method bm25   # baseline
 ```
@@ -73,4 +73,8 @@ python -m src.spanish_template --split test --n 30     # elige 30 consultas con 
 # completar title_es y text_es en data/es/queries_es.csv
 python -m src.evaluate --split test --method dense --queries-es data/es/queries_es.csv --final
 ```
+
+## Estado
+
+Los resultados, el análisis y los casos de errores están en `results/`. El informe en PDF está en `report/`.
 

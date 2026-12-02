@@ -72,7 +72,7 @@ def main(argv=None):
     qrels = load_qrels(data / ("2023-qrels.txt" if args.split == "test" else f"{args.split}.zip"))
     missing = [q["id"] for q in queries if q["id"] not in qrels]
     if missing:
-        raise SystemExit(f"{len(missing)} consultas sin qrels (ej. {missing[:3]}); falta el archivo de relevancias, ver PLAN.md")
+        raise SystemExit(f"{len(missing)} consultas sin qrels (ej. {missing[:3]}); falta el archivo de relevancias (2023-qrels.txt)")
     texts = [query_text(q, tuple(args.fields.split(","))) for q in queries]
 
     bm25_runs = dense_runs = None

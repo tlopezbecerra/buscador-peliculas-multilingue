@@ -1,7 +1,7 @@
 """Carga de datos de TREC ToT 2023.
 
-Esquema tomado de https://trec-tot.github.io/guidelines-2023 (no se pudo comprobar
-contra los archivos reales desde el entorno de desarrollo: ver PLAN.md).
+Esquema tomado de https://trec-tot.github.io/guidelines-2023 y comprobado corriendo el
+código sobre los archivos reales.
 
 - corpus.jsonl: doc_id, page_title, text, wikidata_id, wikidata_classes, sections,
   infoboxes, page_source. doc_id = id de página de Wikipedia.
