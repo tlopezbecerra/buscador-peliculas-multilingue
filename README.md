@@ -42,8 +42,8 @@ notebooks/colab_run.ipynb  celdas para correr todo en Colab
 tests/                     pruebas (datos de juguete, solo para probar el código)
 data/                      datos descargados (ignorado por git)
 results/                   métricas y detalle por consulta
-report/                    informe PDF
-REGISTRO_USO_IA.md              registro del uso de IA para la declaración del informe
+Informe/                    informe PDF
+
 ```
 
 ## Cómo reproducir
