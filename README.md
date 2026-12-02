@@ -2,7 +2,7 @@
 
 TP Integrador: de una situación real a una solución de IA. Dada la descripción libre de una película que la persona no recuerda, el sistema devuelve 10 títulos candidatos. Compara BM25 (línea base) con embeddings multilingües BGE-M3 y con la fusión de ambos (RRF), sobre consultas reales de TREC Tip-of-the-Tongue 2023.
 
-El informe final está en [`Informe/`](Informe/).
+El informe final (PDF) está en [`Informe/Informe_TP_Integrador_Buscador_semantico_multilingue.pdf`](Informe/Informe_TP_Integrador_Buscador_semantico_multilingue.pdf).
 
 ---
 
