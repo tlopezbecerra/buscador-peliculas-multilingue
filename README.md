@@ -42,8 +42,8 @@ notebooks/colab_run.ipynb  celdas para correr todo en Colab
 tests/                     pruebas (datos de juguete, solo para probar el código)
 data/                      datos descargados (ignorado por git)
 results/                   métricas y detalle por consulta
-Informe/                    informe PDF
-
+report/                    informe PDF
+REGISTRO_USO_IA.md              registro del uso de IA para la declaración del informe
 ```
 
 ## Cómo reproducir
@@ -76,5 +76,5 @@ python -m src.evaluate --split test --method dense --queries-es data/es/queries_
 
 ## Estado
 
-Los resultados, el análisis y los casos de errores están en `results/`. El informe en PDF está en `Informe/`.
+Los resultados, el análisis y los casos de errores están en `results/`. El informe en PDF está en `report/`.
 
