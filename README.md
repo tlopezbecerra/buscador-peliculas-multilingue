@@ -76,5 +76,5 @@ python -m src.evaluate --split test --method dense --queries-es data/es/queries_
 
 ## Estado
 
-Los resultados, el análisis y los casos de errores están en `results/`. El informe en PDF está en `report/`.
+Los resultados, el análisis y los casos de errores están en `results/`. El informe en PDF está en `Informe/`.
 
