@@ -1,7 +1,7 @@
 """Embeddings densos con BGE-M3 (recomendado por el docente), sin ajuste fino.
 
-Pensado para correr en Colab con GPU. NO se pudo ejecutar en el entorno donde se
-escribió (sin acceso a Hugging Face): la primera corrida real es el paso de medición.
+Pensado para correr en Colab con GPU (una T4 alcanza; el corpus completo tarda varias
+horas). Los embeddings se guardan en fp16, en tandas de 20.000 páginas.
 
 Medir tiempo con 1.000 páginas (en una carpeta aparte, para no mezclar shards):
     python -m src.dense --limit 1000 --out results/embeddings_test
