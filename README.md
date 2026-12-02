@@ -270,17 +270,3 @@ Toda la lista. El sistema no garantiza que el título esté entre los 10 y no av
 **Qué faltaría para usarlo en la realidad:** validarlo con usuarios y no solo con consultas de un foro, evaluarlo en más idiomas, incluir películas sin página en Wikipedia y medir el tiempo de respuesta.
 
 ---
-
-## Licencias y atribución
-
-- Datos del track: CC BY 4.0 (Zenodo, registro 11104912).
-- Texto del corpus: Wikipedia, CC BY-SA 4.0 y, en la mayoría de los textos, GFDL.
-- Modelo [BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3): licencia MIT.
-- Las consultas de `results/` y `results/es/` son posts del foro "I Remember This Movie" incluidos en el dataset del track.
-
-## Referencias
-
-- Arguello, J., Bhargav, S., Diaz, F., Kanoulas, E. y Mitra, B. (2023). *Overview of the TREC 2023 Tip-of-the-Tongue Track*.
-- Chen, J., Xiao, S., Zhang, P., Luo, K., Lian, D. y Liu, Z. (2024). *M3-Embedding: Multi-Linguality, Multi-Functionality, Multi-Granularity Text Embeddings Through Self-Knowledge Distillation*. arXiv:2402.03216.
-- Robertson, S. y Zaragoza, H. (2009). *The Probabilistic Relevance Framework: BM25 and Beyond*. Foundations and Trends in Information Retrieval, 3(4), 333-389.
-- Cormack, G. V., Clarke, C. L. A. y Büttcher, S. (2009). *Reciprocal Rank Fusion outperforms Condorcet and individual Rank Learning Methods*. SIGIR 2009, pp. 758-759.
